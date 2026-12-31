@@ -1,0 +1,1 @@
+var e=class{debt=0;advance(e,t){for(this.debt+=e*60;this.debt>=1;)this.debt--,t();return this.debt}};export{e as t};

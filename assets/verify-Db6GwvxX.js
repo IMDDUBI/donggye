@@ -1,0 +1,1 @@
+import{t}from"./inputs-B0V7j-C9.js";import{a,o}from"./sim-DlD_PRtH.js";var r=(r,i)=>{let e=t(i,2,o,Math.ceil(o/34));if(!e)return null;for(let t=0;t<e.length;t+=2)if(Math.abs(e[t+1])>83.2)return null;let n=new a(r);for(let t=0;!n.over;n.step())if(e[t]===n.tick){if(!n.drop(e[t+1]))return null;t+=2}return{score:n.score,ticks:n.tick}};export{r as verify};

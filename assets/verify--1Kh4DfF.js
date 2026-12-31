@@ -1,0 +1,1 @@
+import{t}from"./inputs-B0V7j-C9.js";import{n,t as e}from"./sim-ZpxFNu0x.js";var r=(r,i)=>{let a=t(i,2,n,n);if(!a)return null;for(let t=0;t<a.length;t+=2)if(a[t+1]!==0&&a[t+1]!==1)return null;let o=new e(r);for(let t=0;!o.over;o.step())a[t]===o.tick&&(o.press(a[t+1]===1),t+=2);return{score:o.score,ticks:o.tick}};export{r as verify};

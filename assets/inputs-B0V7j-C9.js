@@ -1,0 +1,1 @@
+function e(e,t,n,r){if(!Array.isArray(e)||e.length%t||e.length>r*t||!e.every(Number.isInteger))return null;for(let r=0,i=-1;r<e.length;r+=t){if(e[r]<=i||e[r]>=n)return null;i=e[r]}return e}export{e as t};

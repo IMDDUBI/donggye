@@ -1,0 +1,1 @@
+import{t}from"./inputs-B0V7j-C9.js";import{n,t as e}from"./sim-BrX_t4JH.js";var r=(r,i)=>{let a=t(i,2,n,n/14);if(!a)return null;let o=new e(r);for(let t=0;!o.over;o.step())if(a[t]===o.tick){if(!o.hop(a[t+1]).length)return null;t+=2}return{score:o.score,ticks:o.tick}};export{r as verify};
